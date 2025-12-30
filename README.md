@@ -6,7 +6,7 @@
 
 https://github.com/DanKazh/Harvest_Applications_RIP_2025
 
-https://dankazh.github.io/Harvest_Applications_RIP_2025_frontend
+https://github.com/DanKazh/Harvest_Applications_RIP_2025_frontend
 
 https://github.com/DanKazh/Harvest_Applications_RIP_2025_django
 
